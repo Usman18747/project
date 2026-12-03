@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #dbeafe, #93c5fd);
+    min-height: 100vh;
+    padding: 40px 15px;
+    color: #1e293b;
+}
+
+form {
+    background: white;
+    max-width: 550px;
+    margin: 20px auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+form::before {
+    content: "Student Registration Form";
+    display: block;
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 25px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="datetime-local"],
+select {
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #2563eb;
+    margin: 12px 8px;
+    cursor: pointer;
+}
+
+label {
+    font-size: 15px;
+    cursor: pointer;
+}
+
+form > br {
+    display: block;
+    content: "";
+    margin: 5px;
+}
+
+input[placeholder="FEEDBACK"] {
+    margin-top: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+a {
+    display: inline-block;
+    margin: 15px;
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border: none;
+    border-radius: 12px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #cbd5e1;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    form {
+        padding: 22px;
+    }
+
+    iframe {
+        width: 100%;
+    }
+}

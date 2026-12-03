@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Careers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="wrap">
+      <strong>Campus Careers</strong>
+      <a href="#guide">Applicant guide</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>Find your campus<br>opportunity.</h1>
+      <p>Choose an internship and put your classroom projects to work.</p>
+    </div>
+    <svg viewBox="0 0 200 160" aria-hidden="true">
+      <circle cx="200" cy="170" r="155" fill="#b8d9a6" />
+      <circle cx="200" cy="170" r="110" fill="#7eaf70" />
+      <circle cx="200" cy="170" r="65" fill="#447d48" />
+    </svg>
+  </section>
+
+  <main class="wrap">
+    <form id="application" class="board" action="complete.html" method="get">
+      <fieldset class="roles">
+        <legend>Available roles</legend>
+        <p>Choose one role to open the application form.</p>
+
+        <label class="card">
+          <input id="web" type="radio" name="role" value="web" required>
+          <span>
+            <strong>Web Development Intern</strong>
+            <small>Main Campus · 10-12 weeks</small>
+            Build accessible websites for student societies.
+          </span>
+        </label>
+
+        <label class="card">
+          <input id="data" type="radio" name="role" value="data" required>
+          <span>
+            <strong>Data Analyst Intern</strong>
+            <small>Main Campus · 10-12 weeks</small>
+            Turn student surveys into charts for campus teams.
+          </span>
+        </label>
+
+        <label class="card">
+          <input id="media" type="radio" name="role" value="media" required>
+          <span>
+            <strong>Digital Media Intern</strong>
+            <small>Hybrid · 8-12 weeks</small>
+            Design posters and produce videos for campus events.
+          </span>
+        </label>
+      </fieldset>
+
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Application form</h2>
+        <p class="prompt">Select an internship to begin.</p>
+
+        <div class="fields">
+          <p class="selection">Applying for
+            <strong class="for-web">Web Development Intern</strong>
+            <strong class="for-data">Data Analyst Intern</strong>
+            <strong class="for-media">Digital Media Intern</strong>
+          </p>
+          <p>Use sample details. Fields marked * are required.</p>
+
+          <label for="student">Full name *</label>
+          <input id="student" type="text" maxlength="80" autocomplete="name" required>
+
+          <label for="email">University email *</label>
+          <input id="email" type="email" autocomplete="email" required>
+
+          <label for="portfolio">GitHub or portfolio URL</label>
+          <input id="portfolio" type="url" placeholder="https://github.com/username">
+
+          <label for="resume">Sample resume * (PDF)</label>
+          <input id="resume" type="file" accept=".pdf,application/pdf" required>
+
+          <label for="motivation">Motivation * (20–600 characters)</label>
+          <textarea id="motivation" rows="4" minlength="20" maxlength="600" required></textarea>
+
+          <button type="submit">Complete practice application</button>
+        </div>
+      </section>
+    </form>
+
+    <section id="guide" class="guide">
+      <h2>Applicant guide</h2>
+      <details>
+        <summary>Application steps and weekly hours</summary>
+        <ol>
+          <li>Select one internship.</li>
+          <li>Link your GitHub profile and choose a sample resume.</li>
+          <li>Describe a project that prepared you for the role.</li>
+        </ol>
+        <table>
+          <caption>Weekly commitment</caption>
+          <thead>
+            <tr>
+              <th scope="col">Role</th>
+              <th scope="col">Hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Web Development</td>
+              <td>10-15</td>
+            </tr>
+            <tr>
+              <td>Data Analysis</td>
+              <td>10-15</td>
+            </tr>
+            <tr>
+              <td>Digital Media</td>
+              <td>8-12</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Listen to the application steps</p>
+        <audio controls preload="none" src="#"></audio>
+      </details>
+    </section>
+  </main>
+</body>
+
+</html>
